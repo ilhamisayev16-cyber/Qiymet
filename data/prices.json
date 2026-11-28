@@ -1,5 +1,5 @@
 {
-  "last_updated": "28 November 2026, 00:54",
+  "last_updated": "28 November 2026, 14:49",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -493,14 +493,29 @@
             "price": 2.7
           },
           {
+            "name": "Milla Süd 3.2% 1 l",
+            "norm": "milla süd 3.2% 1 l",
+            "price": 2.49
+          },
+          {
             "name": "Azər Süd 1lt Kefir 1.5% (Plastik Qabda)",
             "norm": "azər süd 1lt kefir 1.5% (plastik qabda)",
             "price": 2.7
           },
           {
+            "name": "Parmalat Süd Protein 1.8% 1 L",
+            "norm": "parmalat süd protein 1.8% 1 l",
+            "price": 5.3
+          },
+          {
             "name": "Pınar Süd 3.3% 1 l",
             "norm": "pınar süd 3.3% 1 l",
             "price": 4.9
+          },
+          {
+            "name": "Parmalat Süd Protein + Kollagen 1.8% 1 L",
+            "norm": "parmalat süd protein + kollagen 1.8% 1 l",
+            "price": 5.5
           },
           {
             "name": "Azər Süd 1.5% 1 l",
@@ -598,6 +613,11 @@
             "price": 4.99
           },
           {
+            "name": "Milla Süd 3.2% 1 l",
+            "norm": "milla süd 3.2% 1 l",
+            "price": 2.49
+          },
+          {
             "name": "Parmalat Süd Laktozasız 1.8% 1 L",
             "norm": "parmalat süd laktozasız 1.8% 1 l",
             "price": 3.59
@@ -643,9 +663,19 @@
             "price": 9.99
           },
           {
+            "name": "Parmalat Süd Protein 1.8% 1 L",
+            "norm": "parmalat süd protein 1.8% 1 l",
+            "price": 5.3
+          },
+          {
             "name": "Alpro Süd Kokos 1L",
             "norm": "alpro süd kokos 1l",
             "price": 9.99
+          },
+          {
+            "name": "Parmalat Süd Protein + Kollagen 1.8% 1 L",
+            "norm": "parmalat süd protein + kollagen 1.8% 1 l",
+            "price": 5.5
           },
           {
             "name": "Milla Süd 0,1% 1 l",
@@ -703,9 +733,19 @@
             "price": 2.7
           },
           {
+            "name": "Milla Süd 3.2% 1 l",
+            "norm": "milla süd 3.2% 1 l",
+            "price": 2.49
+          },
+          {
             "name": "Milla Laktozasız Süd 1.5% 1 L",
             "norm": "milla laktozasız süd 1.5% 1 l",
             "price": 3.29
+          },
+          {
+            "name": "Parmalat Süd Protein 1.8% 1 L",
+            "norm": "parmalat süd protein 1.8% 1 l",
+            "price": 5.3
           },
           {
             "name": "Milla Süd 1,5% 1 l",
@@ -726,6 +766,11 @@
             "name": "Parmalat Süd Laktozasız 3.5% 1 L",
             "norm": "parmalat süd laktozasız 3.5% 1 l",
             "price": 4.99
+          },
+          {
+            "name": "Parmalat Süd Protein + Kollagen 1.8% 1 L",
+            "norm": "parmalat süd protein + kollagen 1.8% 1 l",
+            "price": 5.5
           },
           {
             "name": "Azər Süd 1.5% 1 l",
