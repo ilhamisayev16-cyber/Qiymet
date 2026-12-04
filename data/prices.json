@@ -1,5 +1,5 @@
 {
-  "last_updated": "04 December 2026, 09:25",
+  "last_updated": "04 December 2026, 20:08",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -96,14 +96,14 @@
             "price": 2.79
           },
           {
-            "name": "Milla Laktozasız Süd 1.5% 1l",
-            "norm": "milla laktozasız süd 1.5% 1l",
-            "price": 3.49
-          },
-          {
             "name": "Savuşkin Süd 3 1% 1l",
             "norm": "savuşkin süd 3 1% 1l",
             "price": 2.59
+          },
+          {
+            "name": "Milla Laktozasız Süd 1.5% 1l",
+            "norm": "milla laktozasız süd 1.5% 1l",
+            "price": 3.49
           },
           {
             "name": "Belous Süd 2.5% 1l",
@@ -346,14 +346,14 @@
             "price": 2.25
           },
           {
-            "name": "Milla Laktozasız Süd 1.5% 1l",
-            "norm": "milla laktozasız süd 1.5% 1l",
-            "price": 3.49
-          },
-          {
             "name": "Savuşkin Süd 3 1% 1l",
             "norm": "savuşkin süd 3 1% 1l",
             "price": 2.59
+          },
+          {
+            "name": "Milla Laktozasız Süd 1.5% 1l",
+            "norm": "milla laktozasız süd 1.5% 1l",
+            "price": 3.49
           },
           {
             "name": "Belous Süd 2.5% 1l",
