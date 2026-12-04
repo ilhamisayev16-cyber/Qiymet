@@ -1,5 +1,5 @@
 {
-  "last_updated": "03 December 2026, 14:13",
+  "last_updated": "04 December 2026, 09:25",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -16,14 +16,14 @@
             "price": 3.45
           },
           {
-            "name": "Azərsüd Süd 1.5% 1l",
-            "norm": "azərsüd süd 1.5% 1l",
-            "price": 2.69
-          },
-          {
             "name": "Azərsüd Süd 2.4% 1l",
             "norm": "azərsüd süd 2.4% 1l",
             "price": 2.29
+          },
+          {
+            "name": "Azərsüd Süd 1.5% 1l",
+            "norm": "azərsüd süd 1.5% 1l",
+            "price": 2.69
           },
           {
             "name": "Azərsüd Süd 2.4% 1l",
@@ -38,7 +38,7 @@
           {
             "name": "Milla Süd 3.2% 1l",
             "norm": "milla süd 3.2% 1l",
-            "price": 2.9
+            "price": 2.29
           },
           {
             "name": "Green Milk Kokos Südü 1 L",
@@ -101,14 +101,14 @@
             "price": 3.49
           },
           {
-            "name": "Belous Süd 2.5% 1l",
-            "norm": "belous süd 2.5% 1l",
-            "price": 2.49
-          },
-          {
             "name": "Savuşkin Süd 3 1% 1l",
             "norm": "savuşkin süd 3 1% 1l",
             "price": 2.59
+          },
+          {
+            "name": "Belous Süd 2.5% 1l",
+            "norm": "belous süd 2.5% 1l",
+            "price": 2.49
           },
           {
             "name": "Slavyanskoye Süd 3.2% 1l",
@@ -153,7 +153,7 @@
           {
             "name": "Milla Süd 3.2% 1l",
             "norm": "milla süd 3.2% 1l",
-            "price": 2.9
+            "price": 2.29
           },
           {
             "name": "Savuşkin Süd Uht 1.5%1l",
@@ -161,14 +161,14 @@
             "price": 2.95
           },
           {
-            "name": "Azərsüd Laktozasız Süd Tetrapack 1.5% 1l",
-            "norm": "azərsüd laktozasız süd tetrapack 1.5% 1l",
-            "price": 3.45
-          },
-          {
             "name": "Savuşkin Süd 3 1% 1l",
             "norm": "savuşkin süd 3 1% 1l",
             "price": 2.59
+          },
+          {
+            "name": "Azərsüd Laktozasız Süd Tetrapack 1.5% 1l",
+            "norm": "azərsüd laktozasız süd tetrapack 1.5% 1l",
+            "price": 3.45
           },
           {
             "name": "Milla Süd 1.5% 1l",
@@ -181,14 +181,14 @@
             "price": 2.79
           },
           {
-            "name": "Azərsüd Süd 1.5% 1l",
-            "norm": "azərsüd süd 1.5% 1l",
-            "price": 2.69
-          },
-          {
             "name": "Azərsüd Süd 2.4% 1l",
             "norm": "azərsüd süd 2.4% 1l",
             "price": 2.29
+          },
+          {
+            "name": "Azərsüd Süd 1.5% 1l",
+            "norm": "azərsüd süd 1.5% 1l",
+            "price": 2.69
           },
           {
             "name": "Milla Süd 0.1% 1l",
@@ -288,7 +288,7 @@
           {
             "name": "Milla Süd 3.2% 1l",
             "norm": "milla süd 3.2% 1l",
-            "price": 2.9
+            "price": 2.29
           },
           {
             "name": "Azərsüd Laktozasız Süd Tetrapack 1.5% 1l",
@@ -306,11 +306,6 @@
             "price": 2.79
           },
           {
-            "name": "Azərsüd Süd 1.5% 1l",
-            "norm": "azərsüd süd 1.5% 1l",
-            "price": 2.69
-          },
-          {
             "name": "Belous Süd 3.2% 1l",
             "norm": "belous süd 3.2% 1l",
             "price": 3.6
@@ -324,6 +319,11 @@
             "name": "Azərsüd Süd 2.4% 1l",
             "norm": "azərsüd süd 2.4% 1l",
             "price": 2.29
+          },
+          {
+            "name": "Azərsüd Süd 1.5% 1l",
+            "norm": "azərsüd süd 1.5% 1l",
+            "price": 2.69
           },
           {
             "name": "Milla Süd 0.1% 1l",
@@ -351,24 +351,24 @@
             "price": 3.49
           },
           {
-            "name": "Belous Süd 2.5% 1l",
-            "norm": "belous süd 2.5% 1l",
-            "price": 2.49
-          },
-          {
-            "name": "Azərsüd Kefir 1l*12",
-            "norm": "azərsüd kefir 1l*12",
-            "price": 2.79
-          },
-          {
             "name": "Savuşkin Süd 3 1% 1l",
             "norm": "savuşkin süd 3 1% 1l",
             "price": 2.59
           },
           {
+            "name": "Belous Süd 2.5% 1l",
+            "norm": "belous süd 2.5% 1l",
+            "price": 2.49
+          },
+          {
             "name": "Azərsüd Süd 2.4% 1l",
             "norm": "azərsüd süd 2.4% 1l",
             "price": 2.29
+          },
+          {
+            "name": "Azərsüd Kefir 1l*12",
+            "norm": "azərsüd kefir 1l*12",
+            "price": 2.79
           },
           {
             "name": "Slavyanskoye Süd 3.2% 1l",
