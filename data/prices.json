@@ -1,5 +1,5 @@
 {
-  "last_updated": "04 December 2026, 20:08",
+  "last_updated": "05 December 2026, 05:27",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -38,7 +38,7 @@
           {
             "name": "Milla Süd 3.2% 1l",
             "norm": "milla süd 3.2% 1l",
-            "price": 2.29
+            "price": 1.99
           },
           {
             "name": "Green Milk Kokos Südü 1 L",
@@ -71,11 +71,6 @@
             "price": 2.79
           },
           {
-            "name": "Savuşkin Süd Uht 1.5%1l",
-            "norm": "savuşkin süd uht 1.5%1l",
-            "price": 2.95
-          },
-          {
             "name": "Milla Süd 0.1% 1l",
             "norm": "milla süd 0.1% 1l",
             "price": 2.59
@@ -99,6 +94,11 @@
             "name": "Savuşkin Süd 3 1% 1l",
             "norm": "savuşkin süd 3 1% 1l",
             "price": 2.59
+          },
+          {
+            "name": "Savuşkin Süd Uht 1.5%1l",
+            "norm": "savuşkin süd uht 1.5%1l",
+            "price": 2.95
           },
           {
             "name": "Milla Laktozasız Süd 1.5% 1l",
@@ -153,17 +153,17 @@
           {
             "name": "Milla Süd 3.2% 1l",
             "norm": "milla süd 3.2% 1l",
-            "price": 2.29
-          },
-          {
-            "name": "Savuşkin Süd Uht 1.5%1l",
-            "norm": "savuşkin süd uht 1.5%1l",
-            "price": 2.95
+            "price": 1.99
           },
           {
             "name": "Savuşkin Süd 3 1% 1l",
             "norm": "savuşkin süd 3 1% 1l",
             "price": 2.59
+          },
+          {
+            "name": "Savuşkin Süd Uht 1.5%1l",
+            "norm": "savuşkin süd uht 1.5%1l",
+            "price": 2.95
           },
           {
             "name": "Azərsüd Laktozasız Süd Tetrapack 1.5% 1l",
@@ -288,7 +288,7 @@
           {
             "name": "Milla Süd 3.2% 1l",
             "norm": "milla süd 3.2% 1l",
-            "price": 2.29
+            "price": 1.99
           },
           {
             "name": "Azərsüd Laktozasız Süd Tetrapack 1.5% 1l",
@@ -336,11 +336,6 @@
             "price": 3.0
           },
           {
-            "name": "Savuşkin Süd Uht 1.5%1l",
-            "norm": "savuşkin süd uht 1.5%1l",
-            "price": 2.95
-          },
-          {
             "name": "Kalleh Süd 3% Tetra Pak 1l",
             "norm": "kalleh süd 3% tetra pak 1l",
             "price": 2.25
@@ -349,6 +344,11 @@
             "name": "Savuşkin Süd 3 1% 1l",
             "norm": "savuşkin süd 3 1% 1l",
             "price": 2.59
+          },
+          {
+            "name": "Savuşkin Süd Uht 1.5%1l",
+            "norm": "savuşkin süd uht 1.5%1l",
+            "price": 2.95
           },
           {
             "name": "Milla Laktozasız Süd 1.5% 1l",
@@ -608,14 +608,14 @@
             "price": 4.99
           },
           {
-            "name": "Milla Süd 3.2% 1 l",
-            "norm": "milla süd 3.2% 1 l",
-            "price": 2.89
-          },
-          {
             "name": "Parmalat Süd Laktozasız 1.8% 1 L",
             "norm": "parmalat süd laktozasız 1.8% 1 l",
             "price": 4.35
+          },
+          {
+            "name": "Milla Süd 3.2% 1 l",
+            "norm": "milla süd 3.2% 1 l",
+            "price": 2.89
           },
           {
             "name": "Parmalat Süd 1.8% 1 L",
