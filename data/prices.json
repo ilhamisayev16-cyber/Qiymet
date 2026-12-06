@@ -1,5 +1,5 @@
 {
-  "last_updated": "06 December 2026, 05:03",
+  "last_updated": "06 December 2026, 14:56",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -96,14 +96,14 @@
             "price": 2.59
           },
           {
-            "name": "Savuşkin Süd Uht 1.5%1l",
-            "norm": "savuşkin süd uht 1.5%1l",
-            "price": 2.95
-          },
-          {
             "name": "Milla Şokoladlı Süd 3.3% 1l",
             "norm": "milla şokoladlı süd 3.3% 1l",
             "price": 3.0
+          },
+          {
+            "name": "Savuşkin Süd Uht 1.5%1l",
+            "norm": "savuşkin süd uht 1.5%1l",
+            "price": 2.95
           },
           {
             "name": "Milla Laktozasız Süd 1.5% 1l",
@@ -448,14 +448,14 @@
             "price": 2.79
           },
           {
-            "name": "Milla Laktozasız Süd 1.5% 1 L",
-            "norm": "milla laktozasız süd 1.5% 1 l",
-            "price": 3.29
-          },
-          {
             "name": "Parmalat Süd Laktozasız 3.5% 1 L",
             "norm": "parmalat süd laktozasız 3.5% 1 l",
             "price": 4.99
+          },
+          {
+            "name": "Milla Laktozasız Süd 1.5% 1 L",
+            "norm": "milla laktozasız süd 1.5% 1 l",
+            "price": 3.29
           },
           {
             "name": "Azər Süd 3.2% 1 l",
