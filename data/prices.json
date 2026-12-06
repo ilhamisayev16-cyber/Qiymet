@@ -1,5 +1,5 @@
 {
-  "last_updated": "06 December 2026, 14:56",
+  "last_updated": "06 December 2026, 23:46",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -13,12 +13,12 @@
           {
             "name": "Milla Süd 3.2% 1l",
             "norm": "milla süd 3.2% 1l",
-            "price": 1.99
+            "price": 2.9
           },
           {
             "name": "Azərsüd Süd 2.4% 1l",
             "norm": "azərsüd süd 2.4% 1l",
-            "price": 2.29
+            "price": 2.85
           },
           {
             "name": "Milla Süd 1.5% 1l",
@@ -63,7 +63,7 @@
           {
             "name": "Azərsüd Süd 2.4% 1l",
             "norm": "azərsüd süd 2.4% 1l",
-            "price": 2.29
+            "price": 2.85
           },
           {
             "name": "Savuşkin Süd 3 1% 1l",
@@ -148,12 +148,12 @@
           {
             "name": "Milla Süd 3.2% 1l",
             "norm": "milla süd 3.2% 1l",
-            "price": 1.99
+            "price": 2.9
           },
           {
             "name": "Azərsüd Süd 2.4% 1l",
             "norm": "azərsüd süd 2.4% 1l",
-            "price": 2.29
+            "price": 2.85
           },
           {
             "name": "Milla Süd 1.5% 1l",
@@ -198,7 +198,7 @@
           {
             "name": "Azərsüd Süd 2.4% 1l",
             "norm": "azərsüd süd 2.4% 1l",
-            "price": 2.29
+            "price": 2.85
           },
           {
             "name": "Savuşkin Süd 3 1% 1l",
@@ -288,12 +288,12 @@
           {
             "name": "Milla Süd 3.2% 1l",
             "norm": "milla süd 3.2% 1l",
-            "price": 1.99
+            "price": 2.9
           },
           {
             "name": "Azərsüd Süd 2.4% 1l",
             "norm": "azərsüd süd 2.4% 1l",
-            "price": 2.29
+            "price": 2.85
           },
           {
             "name": "Milla Süd 1.5% 1l",
@@ -338,7 +338,7 @@
           {
             "name": "Azərsüd Süd 2.4% 1l",
             "norm": "azərsüd süd 2.4% 1l",
-            "price": 2.29
+            "price": 2.85
           },
           {
             "name": "Savuşkin Süd 3 1% 1l",
@@ -533,11 +533,6 @@
             "price": 2.59
           },
           {
-            "name": "Atena Süd 3.2% 1 l",
-            "norm": "atena süd 3.2% 1 l",
-            "price": 2.9
-          },
-          {
             "name": "Milla Süd 0,1% 1 l",
             "norm": "milla süd 0.1% 1 l",
             "price": 2.59
@@ -546,6 +541,11 @@
             "name": "Atena Süd 0.5% 1 L",
             "norm": "atena süd 0.5% 1 l",
             "price": 2.59
+          },
+          {
+            "name": "Atena Süd 3.2% 1 l",
+            "norm": "atena süd 3.2% 1 l",
+            "price": 2.9
           },
           {
             "name": "Milla 1lt Süd 2% Şokoladlı Paket",
