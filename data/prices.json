@@ -1,5 +1,5 @@
 {
-  "last_updated": "08 December 2026, 06:00",
+  "last_updated": "08 December 2026, 17:57",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -236,6 +236,11 @@
             "price": 3.0
           },
           {
+            "name": "GREEN MILK BADAM SUDU 1 L",
+            "norm": "green milk badam sudu 1 l",
+            "price": 7.85
+          },
+          {
             "name": "Atena Süd Uht 1.5% 1l",
             "norm": "atena süd uht 1.5% 1l",
             "price": 2.79
@@ -259,11 +264,6 @@
             "name": "Zdorovoye Menyu Soya Südü 1% 1 Lt",
             "norm": "zdorovoye menyu soya südü 1% 1 lt",
             "price": 6.65
-          },
-          {
-            "name": "GREEN MILK BADAM SUDU 1 L",
-            "norm": "green milk badam sudu 1 l",
-            "price": 7.85
           },
           {
             "name": "Kalleh Süd 3% Tetra Pak 1l",
