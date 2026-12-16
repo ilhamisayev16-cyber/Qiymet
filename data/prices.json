@@ -1,5 +1,5 @@
 {
-  "last_updated": "16 December 2026, 16:31",
+  "last_updated": "16 December 2026, 23:39",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -23,7 +23,7 @@
           {
             "name": "Azərsüd Süd 1.5% 1l",
             "norm": "azərsüd süd 1.5% 1l",
-            "price": 2.09
+            "price": 1.89
           },
           {
             "name": "Azərsüd Süd 2.4% 1l",
@@ -183,7 +183,7 @@
           {
             "name": "Azərsüd Süd 1.5% 1l",
             "norm": "azərsüd süd 1.5% 1l",
-            "price": 2.09
+            "price": 1.89
           },
           {
             "name": "Milla Süd 0.1% 1l",
@@ -313,7 +313,7 @@
           {
             "name": "Azərsüd Süd 1.5% 1l",
             "norm": "azərsüd süd 1.5% 1l",
-            "price": 2.09
+            "price": 1.89
           },
           {
             "name": "Azərsüd Süd 2.4% 1l",
@@ -443,11 +443,6 @@
             "price": 2.69
           },
           {
-            "name": "Azər Süd 1.5% Laktozasız 1 l",
-            "norm": "azər süd 1.5% laktozasız 1 l",
-            "price": 3.35
-          },
-          {
             "name": "Azər Süd 1lt Süd 2.4% Paket",
             "norm": "azər süd 1lt süd 2.4% paket",
             "price": 2.79
@@ -496,11 +491,6 @@
             "name": "Parmalat Süd Protein 1.8% 1 L",
             "norm": "parmalat süd protein 1.8% 1 l",
             "price": 5.3
-          },
-          {
-            "name": "Azər Süd 1lt Kefir 1.5% (Plastik Qabda)",
-            "norm": "azər süd 1lt kefir 1.5% (plastik qabda)",
-            "price": 2.7
           },
           {
             "name": "Pınar Süd 3.3% 1 l",
@@ -598,11 +588,6 @@
             "price": 2.8
           },
           {
-            "name": "Azər Süd 1.5% Laktozasız 1 l",
-            "norm": "azər süd 1.5% laktozasız 1 l",
-            "price": 3.35
-          },
-          {
             "name": "Parmalat Süd Laktozasız 3.5% 1 L",
             "norm": "parmalat süd laktozasız 3.5% 1 l",
             "price": 4.99
@@ -703,11 +688,6 @@
             "price": 3.49
           },
           {
-            "name": "Azər Süd 1lt Kefir 1.5% (Plastik Qabda)",
-            "norm": "azər süd 1lt kefir 1.5% (plastik qabda)",
-            "price": 2.7
-          },
-          {
             "name": "Milla Laktozasız Süd 1.5% 1 L",
             "norm": "milla laktozasız süd 1.5% 1 l",
             "price": 3.29
@@ -731,11 +711,6 @@
             "name": "Milla Süd 1,5% 1 l",
             "norm": "milla süd 1.5% 1 l",
             "price": 2.69
-          },
-          {
-            "name": "Azər Süd 1.5% Laktozasız 1 l",
-            "norm": "azər süd 1.5% laktozasız 1 l",
-            "price": 3.35
           },
           {
             "name": "Pınar Süd 3.3% 1 l",
@@ -823,7 +798,7 @@
           {
             "name": "Milla UHT Süd 0.1% 1L",
             "norm": "milla uht süd 0.1% 1l",
-            "price": 2.19
+            "price": 2.59
           },
           {
             "name": "Milla UHT Süd 3.2% 1L",
@@ -838,7 +813,7 @@
           {
             "name": "Azersud Ayran 1L",
             "norm": "azersud ayran 1l",
-            "price": 2.09
+            "price": 2.59
           },
           {
             "name": "Azersud Süd 3.2% 1L",
@@ -848,7 +823,7 @@
           {
             "name": "Milla UHT Süd 0.1% 1L",
             "norm": "milla uht süd 0.1% 1l",
-            "price": 2.19
+            "price": 2.59
           },
           {
             "name": "Milla UHT Süd 3.2% 1L",
@@ -868,7 +843,7 @@
           {
             "name": "Milla UHT Süd 0.1% 1L",
             "norm": "milla uht süd 0.1% 1l",
-            "price": 2.19
+            "price": 2.59
           },
           {
             "name": "Milla UHT Süd 3.2% 1L",
@@ -883,7 +858,7 @@
           {
             "name": "Azersud Ayran 1L",
             "norm": "azersud ayran 1l",
-            "price": 2.09
+            "price": 2.59
           }
         ]
       }
