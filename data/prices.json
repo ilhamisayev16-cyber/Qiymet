@@ -1,5 +1,5 @@
 {
-  "last_updated": "16 December 2026, 01:46",
+  "last_updated": "16 December 2026, 16:31",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -86,11 +86,6 @@
             "price": 2.79
           },
           {
-            "name": "Savuşkin Süd Uht 1.5%1l",
-            "norm": "savuşkin süd uht 1.5%1l",
-            "price": 2.29
-          },
-          {
             "name": "Savuşkin Süd 3 1% 1l",
             "norm": "savuşkin süd 3 1% 1l",
             "price": 3.29
@@ -99,6 +94,11 @@
             "name": "Belous Süd 2.5% 1l",
             "norm": "belous süd 2.5% 1l",
             "price": 2.49
+          },
+          {
+            "name": "Savuşkin Süd Uht 1.5%1l",
+            "norm": "savuşkin süd uht 1.5%1l",
+            "price": 2.29
           },
           {
             "name": "GREEN MILK BADAM SUDU 1 L",
@@ -151,14 +151,14 @@
             "price": 2.9
           },
           {
-            "name": "Savuşkin Süd Uht 1.5%1l",
-            "norm": "savuşkin süd uht 1.5%1l",
-            "price": 2.29
-          },
-          {
             "name": "Savuşkin Süd 3 1% 1l",
             "norm": "savuşkin süd 3 1% 1l",
             "price": 3.29
+          },
+          {
+            "name": "Savuşkin Süd Uht 1.5%1l",
+            "norm": "savuşkin süd uht 1.5%1l",
+            "price": 2.29
           },
           {
             "name": "Azərsüd Laktozasız Süd Tetrapack 1.5% 1l",
@@ -296,14 +296,14 @@
             "price": 2.35
           },
           {
-            "name": "Belous Süd 3.2% 1l",
-            "norm": "belous süd 3.2% 1l",
-            "price": 3.6
-          },
-          {
             "name": "Parmalat Süd 1.8% Uht 1l",
             "norm": "parmalat süd 1.8% uht 1l",
             "price": 4.09
+          },
+          {
+            "name": "Belous Süd 3.2% 1l",
+            "norm": "belous süd 3.2% 1l",
+            "price": 3.6
           },
           {
             "name": "Milla Süd 1.5% 1l",
@@ -336,11 +336,6 @@
             "price": 3.49
           },
           {
-            "name": "Savuşkin Süd Uht 1.5%1l",
-            "norm": "savuşkin süd uht 1.5%1l",
-            "price": 2.29
-          },
-          {
             "name": "Savuşkin Süd 3 1% 1l",
             "norm": "savuşkin süd 3 1% 1l",
             "price": 3.29
@@ -349,6 +344,11 @@
             "name": "Belous Süd 2.5% 1l",
             "norm": "belous süd 2.5% 1l",
             "price": 2.49
+          },
+          {
+            "name": "Savuşkin Süd Uht 1.5%1l",
+            "norm": "savuşkin süd uht 1.5%1l",
+            "price": 2.29
           },
           {
             "name": "Kalleh Süd 3% Tetra Pak 1l",
@@ -435,12 +435,12 @@
           {
             "name": "Azər Süd 3.2% 1 l",
             "norm": "azər süd 3.2% 1 l",
-            "price": 2.39
+            "price": 2.89
           },
           {
             "name": "Milla Süd 1,5% 1 l",
             "norm": "milla süd 1.5% 1 l",
-            "price": 2.29
+            "price": 2.69
           },
           {
             "name": "Azər Süd 1.5% Laktozasız 1 l",
@@ -460,7 +460,7 @@
           {
             "name": "Savuskin Pr.1lt Süd 3,1% Paket",
             "norm": "savuskin pr.1lt süd 3.1% paket",
-            "price": 2.55
+            "price": 3.1
           },
           {
             "name": "Azər Süd 1.5% 1 l",
@@ -478,14 +478,14 @@
             "price": 2.8
           },
           {
-            "name": "Sevimli Dad Süd 1.5% 1 L",
-            "norm": "sevimli dad süd 1.5% 1 l",
-            "price": 2.55
-          },
-          {
             "name": "Sevimli Dad Süd 2.4% 1 L",
             "norm": "sevimli dad süd 2.4% 1 l",
             "price": 2.7
+          },
+          {
+            "name": "Sevimli Dad Süd 1.5% 1 L",
+            "norm": "sevimli dad süd 1.5% 1 l",
+            "price": 2.55
           },
           {
             "name": "Milla Süd 3.2% 1 l",
@@ -550,12 +550,12 @@
           {
             "name": "Milla 1lt Süd 2% Şokoladlı Paket",
             "norm": "milla 1lt süd 2% şokoladlı paket",
-            "price": 2.99
+            "price": 3.49
           },
           {
             "name": "Süd Y belous 2 5% T/p 1 Lt",
             "norm": "süd y belous 2 5% t/p 1 lt",
-            "price": 2.75
+            "price": 3.15
           },
           {
             "name": "Atena Light Süd 0.3% 1 L",
@@ -565,12 +565,12 @@
           {
             "name": "Azər Süd 3.2% 1 l",
             "norm": "azər süd 3.2% 1 l",
-            "price": 2.39
+            "price": 2.89
           },
           {
             "name": "Milla Süd 1,5% 1 l",
             "norm": "milla süd 1.5% 1 l",
-            "price": 2.29
+            "price": 2.69
           },
           {
             "name": "Azər Süd 1lt Süd 2.4% Paket",
@@ -580,7 +580,7 @@
           {
             "name": "Savuskin Pr.1lt Süd 3,1% Paket",
             "norm": "savuskin pr.1lt süd 3.1% paket",
-            "price": 2.55
+            "price": 3.1
           },
           {
             "name": "Azər Süd 1.5% 1 l",
@@ -623,14 +623,14 @@
             "price": 4.9
           },
           {
-            "name": "Sevimli Dad Süd 1.5% 1 L",
-            "norm": "sevimli dad süd 1.5% 1 l",
-            "price": 2.55
-          },
-          {
             "name": "Sevimli Dad Süd 2.4% 1 L",
             "norm": "sevimli dad süd 2.4% 1 l",
             "price": 2.7
+          },
+          {
+            "name": "Sevimli Dad Süd 1.5% 1 L",
+            "norm": "sevimli dad süd 1.5% 1 l",
+            "price": 2.55
           },
           {
             "name": "Milla Süd 2.5% 1 l",
@@ -675,12 +675,12 @@
           {
             "name": "Milla 1lt Süd 2% Şokoladlı Paket",
             "norm": "milla 1lt süd 2% şokoladlı paket",
-            "price": 2.99
+            "price": 3.49
           },
           {
             "name": "Süd Y belous 2 5% T/p 1 Lt",
             "norm": "süd y belous 2 5% t/p 1 lt",
-            "price": 2.75
+            "price": 3.15
           },
           {
             "name": "Atena Light Süd 0.3% 1 L",
@@ -695,12 +695,12 @@
           {
             "name": "Savuskin Pr.1lt Süd 3,1% Paket",
             "norm": "savuskin pr.1lt süd 3.1% paket",
-            "price": 2.55
+            "price": 3.1
           },
           {
             "name": "Milla 1lt Süd 2% Şokoladlı Paket",
             "norm": "milla 1lt süd 2% şokoladlı paket",
-            "price": 2.99
+            "price": 3.49
           },
           {
             "name": "Azər Süd 1lt Kefir 1.5% (Plastik Qabda)",
@@ -725,12 +725,12 @@
           {
             "name": "Azər Süd 3.2% 1 l",
             "norm": "azər süd 3.2% 1 l",
-            "price": 2.39
+            "price": 2.89
           },
           {
             "name": "Milla Süd 1,5% 1 l",
             "norm": "milla süd 1.5% 1 l",
-            "price": 2.29
+            "price": 2.69
           },
           {
             "name": "Azər Süd 1.5% Laktozasız 1 l",
@@ -798,14 +798,14 @@
             "price": 2.5
           },
           {
-            "name": "Sevimli Dad Süd 1.5% 1 L",
-            "norm": "sevimli dad süd 1.5% 1 l",
-            "price": 2.55
-          },
-          {
             "name": "Sevimli Dad Süd 2.4% 1 L",
             "norm": "sevimli dad süd 2.4% 1 l",
             "price": 2.7
+          },
+          {
+            "name": "Sevimli Dad Süd 1.5% 1 L",
+            "norm": "sevimli dad süd 1.5% 1 l",
+            "price": 2.55
           },
           {
             "name": "Atena Süd 3.2% 1 l",
