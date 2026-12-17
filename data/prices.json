@@ -1,5 +1,5 @@
 {
-  "last_updated": "17 December 2026, 12:09",
+  "last_updated": "17 December 2026, 21:39",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -46,14 +46,14 @@
             "price": 4.09
           },
           {
-            "name": "Parmalat Süd 3.5% Paket 1 L",
-            "norm": "parmalat süd 3.5% paket 1 l",
-            "price": 4.85
-          },
-          {
             "name": "Belous Süd 3.2% 1l",
             "norm": "belous süd 3.2% 1l",
             "price": 3.6
+          },
+          {
+            "name": "Parmalat Süd 3.5% Paket 1 L",
+            "norm": "parmalat süd 3.5% paket 1 l",
+            "price": 4.85
           },
           {
             "name": "Green Milk Kokos Südü 1 L",
@@ -124,6 +124,11 @@
             "name": "Atena Uht Süd 3.2% 1 Lt",
             "norm": "atena uht süd 3.2% 1 lt",
             "price": 2.99
+          },
+          {
+            "name": "Alpro Şokolad Bitki Südü 1l",
+            "norm": "alpro şokolad bitki südü 1l",
+            "price": 10.49
           },
           {
             "name": "Kalleh Süd 3% Tetra Pak 1l",
@@ -356,14 +361,14 @@
             "price": 2.25
           },
           {
-            "name": "Azərsüd Süd 2.4% 1l",
-            "norm": "azərsüd süd 2.4% 1l",
-            "price": 2.85
-          },
-          {
             "name": "Azərsüd Kefir 1l*12",
             "norm": "azərsüd kefir 1l*12",
             "price": 2.79
+          },
+          {
+            "name": "Azərsüd Süd 2.4% 1l",
+            "norm": "azərsüd süd 2.4% 1l",
+            "price": 2.85
           },
           {
             "name": "Slavyanskoye Süd 3.2% 1l",
@@ -793,7 +798,7 @@
           {
             "name": "Azersud Süd 3.2% 1L",
             "norm": "azersud süd 3.2% 1l",
-            "price": 2.9
+            "price": 2.39
           },
           {
             "name": "Milla UHT Süd 0.1% 1L",
@@ -818,7 +823,7 @@
           {
             "name": "Azersud Süd 3.2% 1L",
             "norm": "azersud süd 3.2% 1l",
-            "price": 2.9
+            "price": 2.39
           },
           {
             "name": "Milla UHT Süd 0.1% 1L",
@@ -838,7 +843,7 @@
           {
             "name": "Azersud Süd 3.2% 1L",
             "norm": "azersud süd 3.2% 1l",
-            "price": 2.9
+            "price": 2.39
           },
           {
             "name": "Milla UHT Süd 0.1% 1L",
