@@ -1,5 +1,5 @@
 {
-  "last_updated": "17 December 2026, 21:39",
+  "last_updated": "18 December 2026, 03:25",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -528,11 +528,6 @@
             "price": 2.9
           },
           {
-            "name": "Azər Süd Ayran 1.4% 1 l",
-            "norm": "azər süd ayran 1.4% 1 l",
-            "price": 2.05
-          },
-          {
             "name": "Atena Süd 0.5% 1 L",
             "norm": "atena süd 0.5% 1 l",
             "price": 2.59
@@ -761,11 +756,6 @@
             "name": "Atena Süd 2.4% 1 l",
             "norm": "atena süd 2.4% 1 l",
             "price": 2.79
-          },
-          {
-            "name": "Azər Süd Ayran 1.4% 1 l",
-            "norm": "azər süd ayran 1.4% 1 l",
-            "price": 2.05
           },
           {
             "name": "Atena Süd 0.5% 1 L",
