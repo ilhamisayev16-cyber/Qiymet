@@ -1,5 +1,5 @@
 {
-  "last_updated": "20 December 2026, 02:59",
+  "last_updated": "20 December 2026, 11:26",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -46,14 +46,14 @@
             "price": 4.09
           },
           {
-            "name": "Belous Süd 3.2% 1l",
-            "norm": "belous süd 3.2% 1l",
-            "price": 3.6
-          },
-          {
             "name": "Parmalat Süd 3.5% Paket 1 L",
             "norm": "parmalat süd 3.5% paket 1 l",
             "price": 4.85
+          },
+          {
+            "name": "Belous Süd 3.2% 1l",
+            "norm": "belous süd 3.2% 1l",
+            "price": 3.6
           },
           {
             "name": "Green Milk Kokos Südü 1 L",
@@ -129,11 +129,6 @@
             "name": "Kalleh Süd 3% Tetra Pak 1l",
             "norm": "kalleh süd 3% tetra pak 1l",
             "price": 2.25
-          },
-          {
-            "name": "Alpro Şokolad Bitki Südü 1l",
-            "norm": "alpro şokolad bitki südü 1l",
-            "price": 10.49
           },
           {
             "name": "Zdorovoye Menyu Soya Südü 1% 1 Lt",
