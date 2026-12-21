@@ -1,5 +1,5 @@
 {
-  "last_updated": "21 December 2026, 13:54",
+  "last_updated": "21 December 2026, 23:56",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -498,11 +498,6 @@
             "price": 2.55
           },
           {
-            "name": "Milla Süd 3.2% 1 l",
-            "norm": "milla süd 3.2% 1 l",
-            "price": 2.39
-          },
-          {
             "name": "Parmalat Süd Protein 1.8% 1 L",
             "norm": "parmalat süd protein 1.8% 1 l",
             "price": 5.3
@@ -623,11 +618,6 @@
             "price": 3.49
           },
           {
-            "name": "Milla Süd 3.2% 1 l",
-            "norm": "milla süd 3.2% 1 l",
-            "price": 2.39
-          },
-          {
             "name": "Pınar Süd 3.3% 1 l",
             "norm": "pınar süd 3.3% 1 l",
             "price": 4.9
@@ -716,11 +706,6 @@
             "name": "Milla Laktozasız Süd 1.5% 1 L",
             "norm": "milla laktozasız süd 1.5% 1 l",
             "price": 2.8
-          },
-          {
-            "name": "Milla Süd 3.2% 1 l",
-            "norm": "milla süd 3.2% 1 l",
-            "price": 2.39
           },
           {
             "name": "Parmalat Süd Protein 1.8% 1 L",
