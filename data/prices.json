@@ -1,5 +1,5 @@
 {
-  "last_updated": "21 December 2026, 23:56",
+  "last_updated": "22 December 2026, 05:15",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -41,14 +41,14 @@
             "price": 2.9
           },
           {
-            "name": "Belous Süd 3.2% 1l",
-            "norm": "belous süd 3.2% 1l",
-            "price": 3.6
-          },
-          {
             "name": "Parmalat Süd 1.8% Uht 1l",
             "norm": "parmalat süd 1.8% uht 1l",
             "price": 4.09
+          },
+          {
+            "name": "Belous Süd 3.2% 1l",
+            "norm": "belous süd 3.2% 1l",
+            "price": 3.6
           },
           {
             "name": "Parmalat Süd 3.5% Paket 1 L",
@@ -708,14 +708,14 @@
             "price": 2.8
           },
           {
-            "name": "Parmalat Süd Protein 1.8% 1 L",
-            "norm": "parmalat süd protein 1.8% 1 l",
-            "price": 5.3
-          },
-          {
             "name": "Azər Süd 3.2% 1 l",
             "norm": "azər süd 3.2% 1 l",
             "price": 2.89
+          },
+          {
+            "name": "Parmalat Süd Protein 1.8% 1 L",
+            "norm": "parmalat süd protein 1.8% 1 l",
+            "price": 5.3
           },
           {
             "name": "Milla Süd 1,5% 1 l",
