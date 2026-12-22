@@ -1,5 +1,5 @@
 {
-  "last_updated": "22 December 2026, 05:15",
+  "last_updated": "22 December 2026, 13:14",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -129,11 +129,6 @@
             "name": "Kalleh Süd 3% Tetra Pak 1l",
             "norm": "kalleh süd 3% tetra pak 1l",
             "price": 2.25
-          },
-          {
-            "name": "Alpro Şokolad Bitki Südü 1l",
-            "norm": "alpro şokolad bitki südü 1l",
-            "price": 10.49
           },
           {
             "name": "Zdorovoye Menyu Soya Südü 1% 1 Lt",
@@ -826,6 +821,11 @@
             "price": 2.59
           },
           {
+            "name": "Azersud Nanəli Ayran 1L",
+            "norm": "azersud nanəli ayran 1l",
+            "price": 2.59
+          },
+          {
             "name": "Azersud Ayran 1L",
             "norm": "azersud ayran 1l",
             "price": 2.59
@@ -851,6 +851,11 @@
             "price": 2.59
           },
           {
+            "name": "Azersud Nanəli Ayran 1L",
+            "norm": "azersud nanəli ayran 1l",
+            "price": 2.59
+          },
+          {
             "name": "Azersud Süd 3.2% 1L",
             "norm": "azersud süd 3.2% 1l",
             "price": 2.9
@@ -868,6 +873,11 @@
           {
             "name": "Milla UHT Süd 0.1% 1L",
             "norm": "milla uht süd 0.1% 1l",
+            "price": 2.59
+          },
+          {
+            "name": "Azersud Nanəli Ayran 1L",
+            "norm": "azersud nanəli ayran 1l",
             "price": 2.59
           },
           {
