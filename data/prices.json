@@ -1,5 +1,5 @@
 {
-  "last_updated": "23 December 2026, 04:13",
+  "last_updated": "23 December 2026, 12:55",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -126,9 +126,9 @@
             "price": 2.99
           },
           {
-            "name": "Alpro Şokolad Bitki Südü 1l",
-            "norm": "alpro şokolad bitki südü 1l",
-            "price": 10.49
+            "name": "Kalleh Süd 3% Tetra Pak 1l",
+            "norm": "kalleh süd 3% tetra pak 1l",
+            "price": 2.25
           },
           {
             "name": "Zdorovoye Menyu Soya Südü 1% 1 Lt",
@@ -261,6 +261,11 @@
             "price": 4.69
           },
           {
+            "name": "Kalleh Süd 3% Tetra Pak 1l",
+            "norm": "kalleh süd 3% tetra pak 1l",
+            "price": 2.25
+          },
+          {
             "name": "Zdorovoye Menyu Kalsium Və Vitaminlə Zəngin Yulaf Südü 1% 1 Lt",
             "norm": "zdorovoye menyu kalsium və vitaminlə zəngin yulaf südü 1% 1 lt",
             "price": 4.69
@@ -314,6 +319,11 @@
             "name": "Azərsüd Süd 2.4% 1l",
             "norm": "azərsüd süd 2.4% 1l",
             "price": 2.85
+          },
+          {
+            "name": "Kalleh Süd 3% Tetra Pak 1l",
+            "norm": "kalleh süd 3% tetra pak 1l",
+            "price": 2.25
           },
           {
             "name": "Milla Laktozasız Süd 1.5% 1l",
