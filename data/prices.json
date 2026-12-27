@@ -1,5 +1,5 @@
 {
-  "last_updated": "26 December 2026, 21:15",
+  "last_updated": "27 December 2026, 03:40",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -623,14 +623,14 @@
             "price": 5.3
           },
           {
-            "name": "Alpro Süd Badam 1L",
-            "norm": "alpro süd badam 1l",
-            "price": 9.99
-          },
-          {
             "name": "Atena Süd 3.2% 1 l",
             "norm": "atena süd 3.2% 1 l",
             "price": 2.9
+          },
+          {
+            "name": "Alpro Süd Badam 1L",
+            "norm": "alpro süd badam 1l",
+            "price": 9.99
           },
           {
             "name": "Milla Süd 0,1% 1 l",
