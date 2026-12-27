@@ -1,5 +1,5 @@
 {
-  "last_updated": "27 December 2026, 03:40",
+  "last_updated": "27 December 2026, 12:25",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -156,13 +156,13 @@
             "price": 2.79
           },
           {
-            "name": "Milla Süd 1.5% 1l",
-            "norm": "milla süd 1.5% 1l",
+            "name": "Azərsüd Süd 1.5% 1l",
+            "norm": "azərsüd süd 1.5% 1l",
             "price": 2.69
           },
           {
-            "name": "Azərsüd Süd 1.5% 1l",
-            "norm": "azərsüd süd 1.5% 1l",
+            "name": "Milla Süd 1.5% 1l",
+            "norm": "milla süd 1.5% 1l",
             "price": 2.69
           },
           {
