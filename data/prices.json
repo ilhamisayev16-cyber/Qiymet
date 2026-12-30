@@ -1,5 +1,5 @@
 {
-  "last_updated": "30 December 2026, 13:28",
+  "last_updated": "30 December 2026, 23:08",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -448,6 +448,11 @@
             "price": 2.55
           },
           {
+            "name": "Valio Süd Eila 1.5% T/P 1 L",
+            "norm": "valio süd eila 1.5% t/p 1 l",
+            "price": 6.99
+          },
+          {
             "name": "Parmalat 1 lt Süd 3,5% Paket",
             "norm": "parmalat 1 lt süd 3.5% paket",
             "price": 4.6
@@ -613,6 +618,11 @@
             "price": 2.55
           },
           {
+            "name": "Valio Süd Eila 1.5% T/P 1 L",
+            "norm": "valio süd eila 1.5% t/p 1 l",
+            "price": 6.99
+          },
+          {
             "name": "Milla Süd 2.5% 1 l",
             "norm": "milla süd 2.5% 1 l",
             "price": 2.79
@@ -801,6 +811,11 @@
             "name": "Sevimli Dad Süd 1.5% 1 L",
             "norm": "sevimli dad süd 1.5% 1 l",
             "price": 2.55
+          },
+          {
+            "name": "Valio Süd Eila 1.5% T/P 1 L",
+            "norm": "valio süd eila 1.5% t/p 1 l",
+            "price": 6.99
           },
           {
             "name": "Azər Süd Ayran 1.4% 1 l",
