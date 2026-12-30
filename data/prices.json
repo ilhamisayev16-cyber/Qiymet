@@ -1,5 +1,5 @@
 {
-  "last_updated": "30 December 2026, 04:22",
+  "last_updated": "30 December 2026, 13:28",
   "categories": {
     "sud": {
       "name": "Süd 1L",
@@ -831,11 +831,6 @@
             "price": 2.69
           },
           {
-            "name": "Milla UHT Süd 0.1% 1L",
-            "norm": "milla uht süd 0.1% 1l",
-            "price": 2.59
-          },
-          {
             "name": "Azersud Ayran 1L",
             "norm": "azersud ayran 1l",
             "price": 2.59
@@ -856,11 +851,6 @@
             "price": 2.69
           },
           {
-            "name": "Milla UHT Süd 0.1% 1L",
-            "norm": "milla uht süd 0.1% 1l",
-            "price": 2.59
-          },
-          {
             "name": "Azersud Süd 3.2% 1L",
             "norm": "azersud süd 3.2% 1l",
             "price": 2.39
@@ -874,11 +864,6 @@
             "name": "Milla UHT Süd 1.5% 1L",
             "norm": "milla uht süd 1.5% 1l",
             "price": 2.69
-          },
-          {
-            "name": "Milla UHT Süd 0.1% 1L",
-            "norm": "milla uht süd 0.1% 1l",
-            "price": 2.59
           },
           {
             "name": "Azersud Ayran 1L",
